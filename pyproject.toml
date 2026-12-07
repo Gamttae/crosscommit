@@ -1,0 +1,13 @@
+[project]
+name = "crosscommit"
+version = "0.1.0"
+description = "A crossword made from your repo's commit subjects"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[project.scripts]
+crosscommit = "crosscommit:cli"
+
+[tool.setuptools]
+package-dir = { "" = "scripts" }
+py-modules = ["crosscommit"]
